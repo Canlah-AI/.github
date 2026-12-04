@@ -2,9 +2,8 @@
 
 **CANLAH AI PTE. LTD.** · UEN 202612231Z · Singapore · [canlah.ai](https://canlah.ai)
 
-An SEO + GEO (generative engine optimization) agency. We measure whether AI engines —
-ChatGPT, Perplexity, Gemini, Google AI Overviews — actually recommend a brand, and we publish
-the method so the measurement can be re-run by someone who does not trust us.
+Canlah AI is a Singapore GEO agency that delivers results, and free AI visibility monitoring is the way in.
+We publish our method and data so anyone can re-run the checks without trusting us.
 
 > Not affiliated with any other product or company using the name "Canlah".
 > Our legal entity is CANLAH AI PTE. LTD., registered in Singapore (UEN 202612231Z).
@@ -15,11 +14,15 @@ the method so the measurement can be re-run by someone who does not trust us.
 
 | | |
 |---|---|
+| **[Canlah GEO — Chrome extension](https://canlah.ai/extension/)** | See whether ChatGPT and Google AI Overviews mention your brand, where they rank you and which sites they cite. Free right now: sign in with Google, no card. |
+| **[Same Question, Seven Engines](https://canlah.ai/lab/seven-engines/)** | Source-forensics case study, CC BY 4.0: one buyer question asked of seven search and AI-answer engines in English and Chinese, every citation captured. No page was cited by more than 4 of the 7 engines. Data, prompts and code: [seven-engines-geo-forensics](https://github.com/Canlah-AI/seven-engines-geo-forensics). |
 | **[Agent-Readiness of 50 Cross-Border DTC Brands](https://canlah.ai/data/agent-readiness-2026/)** | Open dataset, CC BY 4.0. Which storefronts expose the files an AI shopping agent looks for. Of the 25 UCP manifests we found, **25 were issued by Shopify — none by the brand**. Raw CSV + method + limits. |
 | **[GEO Playbook](https://canlah.ai/playbook/)** | Our GEO method, measured on ChatGPT and Google AI Mode rather than asserted: a blueprint for each of 46 cited-page types, and advertising rules for regulated industries checked against the statute text. CC BY 4.0. Agent-ready version: [geo-playbook](https://github.com/Canlah-AI/geo-playbook) · DOI [10.5281/zenodo.23005022](https://doi.org/10.5281/zenodo.23005022). |
 | **[Singapore GEO Citation Probes 2026-09](https://canlah.ai/data/ai-citations-sg-2026/)** | Open dataset, CC BY 4.0, from API probes. 110 Singapore buyer questions, 917 citation rows. On the same question, ChatGPT and Google AI Mode shared **19 of 507** cited URLs. [GitHub](https://github.com/Canlah-AI/ai-citations-sg-2026) · [Hugging Face](https://huggingface.co/datasets/CanlahAI/ai-citations-sg-2026) · DOI [10.5281/zenodo.23005020](https://doi.org/10.5281/zenodo.23005020). |
 | **[Marketing in the Agent Era](https://canlah.ai/whitepaper/)** | 13 chapters, EN + 中文, free to read in full — no email wall. |
 | **[Skills Radar](https://canlah.ai/marketing-skills/)** | An independent index of 433 third-party MCP servers, 30 of them verified by a real `tools/list` handshake — with the dead and unmaintained ones left visible. |
+| **[marketing-agents](https://github.com/Canlah-AI/marketing-agents)** | 28 marketing agents for Claude Code: SEO and GEO, content, social, e-commerce and China platforms. Expanded from [agency-agents](https://github.com/msitarzewski/agency-agents) (MIT); original copyright kept. |
+| **[AI Search Glossary](https://canlah.ai/glossary/)** | Short definitions of query fan-out, grounding, AI share of voice, AI crawlers and related terms, each with its sources and the date they were checked. EN + 中文. |
 | **[Our own AI-visibility log](https://canlah.ai/)** | We run the same audit on ourselves and publish every round, including the rounds where nothing improved. |
 
 ## Method, stated plainly
